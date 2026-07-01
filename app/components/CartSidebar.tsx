@@ -6,21 +6,24 @@ import { useCart } from '../context/CartContext';
 
 interface CartSidebarProps {
     onCheckout: () => void;
+    hideHeader?: boolean;
 }
 
-export default function CartSidebar({ onCheckout }: CartSidebarProps) {
+export default function CartSidebar({ onCheckout, hideHeader }: CartSidebarProps) {
     const { items, updateQuantity, removeItem, total } = useCart();
 
     return (
-        <div id="cart" className="sticky top-24 bg-zinc-900/80 backdrop-blur-xl border border-white/8 rounded-2xl p-6 flex flex-col gap-4 max-h-[85vh] overflow-hidden">
+        <div id="cart" className="w-full flex md:flex-col flex-col gap-4">
             {/* Header */}
-            <div className="flex items-center justify-between pb-4 border-b border-white/10">
-                <div className="flex items-center gap-3">
-                    <ShoppingBag size={20} className="text-red-500" />
-                    <h2 className="text-white font-bold text-lg">Корзина</h2>
+            {!hideHeader && (
+                <div className="flex items-center justify-between pb-4 border-b border-white/10">
+                    <div className="flex items-center gap-3">
+                        <ShoppingBag size={20} className="text-red-500" />
+                        <h2 className="text-white font-bold text-lg">Корзина</h2>
+                    </div>
+                    <span className="text-white/40 text-sm">{items.length} позиции</span>
                 </div>
-                <span className="text-white/40 text-sm">{items.length} позиции</span>
-            </div>
+            )}
 
             {/* Items */}
             <div className="flex-1 overflow-y-auto space-y-3 scrollbar-thin pr-1">

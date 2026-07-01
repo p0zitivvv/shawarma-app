@@ -5,6 +5,7 @@ import Header from './components/Header';
 import Hero from './components/Hero';
 import MenuSection from './components/MenuSection';
 import CartSidebar from './components/CartSidebar';
+import MobileCart from './components/MobileCart';
 import OrderModal from './components/OrderModal';
 import WhyUs from './components/WhyUs';
 import InfoSections from './components/InfoSections';
@@ -29,15 +30,12 @@ export default function Home() {
               </div>
 
               {/* Cart sidebar - desktop */}
-              <div className="hidden lg:block w-[340px] xl:w-[380px] flex-shrink-0 py-24">
-                <CartSidebar onCheckout={() => setOrderOpen(true)} />
-              </div>
-            </div>
-
-            {/* Mobile cart CTA */}
-            <div className="lg:hidden px-6 pb-10">
-              <div className="bg-zinc-900/80 backdrop-blur-xl border border-white/8 rounded-2xl">
-                <CartSidebar onCheckout={() => setOrderOpen(true)} />
+              <div className="hidden lg:block w-[340px] xl:w-[380px] flex-shrink-0 pt-24 pb-10">
+                <div className="sticky top-24 bg-zinc-900/80 backdrop-blur-xl border border-white/8 rounded-2xl p-6 flex flex-col max-h-[calc(100vh-8rem)]">
+                  <div className="overflow-y-auto scrollbar-thin">
+                    <CartSidebar onCheckout={() => setOrderOpen(true)} />
+                  </div>
+                </div>
               </div>
             </div>
           </div>
@@ -48,6 +46,7 @@ export default function Home() {
       </main>
       <Footer />
       <OrderModal isOpen={orderOpen} onClose={() => setOrderOpen(false)} />
+      <MobileCart onCheckout={() => setOrderOpen(true)} />
     </>
   );
 }
