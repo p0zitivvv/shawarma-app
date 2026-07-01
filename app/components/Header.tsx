@@ -55,27 +55,8 @@ export default function Header() {
                     ))}
                 </nav>
 
-                {/* Cart button */}
+                {/* Actions */}
                 <div className="flex items-center justify-end gap-4">
-                    <a href="#cart" className="relative group">
-                        <div className="w-11 h-11 rounded-full border border-white/20 flex items-center justify-center group-hover:border-red-500 group-hover:bg-red-600/10 transition-all duration-300">
-                            <ShoppingCart size={18} className="text-white/70 group-hover:text-white transition-colors" />
-                        </div>
-                        <AnimatePresence>
-                            {totalItems > 0 && (
-                                <motion.span
-                                    key="badge"
-                                    initial={{ scale: 0 }}
-                                    animate={{ scale: 1 }}
-                                    exit={{ scale: 0 }}
-                                    className="absolute -top-1 -right-1 w-5 h-5 bg-red-600 rounded-full flex items-center justify-center text-white text-[10px] font-bold"
-                                >
-                                    {totalItems}
-                                </motion.span>
-                            )}
-                        </AnimatePresence>
-                    </a>
-
                     {/* Mobile menu toggle */}
                     <button
                         className="md:hidden w-10 h-10 flex items-center justify-center text-white/70 hover:text-white"
