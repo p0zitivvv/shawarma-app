@@ -18,14 +18,14 @@ export default function MobileCart({ onCheckout }: MobileCartProps) {
         <>
             {/* Floating Action Button */}
             <AnimatePresence>
-                {totalItems > 0 && !isOpen && (
+                {!isOpen && (
                     <motion.button
                         initial={{ scale: 0, opacity: 0, y: 20 }}
                         animate={{ scale: 1, opacity: 1, y: 0 }}
                         exit={{ scale: 0, opacity: 0, y: 20 }}
                         whileTap={{ scale: 0.9 }}
                         onClick={() => setIsOpen(true)}
-                        className="lg:hidden fixed bottom-6 right-6 z-40 bg-red-600 text-white rounded-full p-4 shadow-[0_4px_30px_rgba(220,38,38,0.5)] flex items-center justify-center gap-2"
+                        className="fixed bottom-6 right-6 z-40 bg-red-600 text-white rounded-full p-4 shadow-[0_4px_30px_rgba(220,38,38,0.5)] flex items-center justify-center gap-2 hover:bg-red-500 transition-colors"
                     >
                         <div className="relative">
                             <ShoppingBag size={24} />
@@ -37,7 +37,7 @@ export default function MobileCart({ onCheckout }: MobileCartProps) {
                 )}
             </AnimatePresence>
 
-            {/* Cart Modal for Mobile */}
+            {/* Cart Modal */}
             <AnimatePresence>
                 {isOpen && (
                     <>
@@ -46,14 +46,14 @@ export default function MobileCart({ onCheckout }: MobileCartProps) {
                             animate={{ opacity: 1 }}
                             exit={{ opacity: 0 }}
                             onClick={() => setIsOpen(false)}
-                            className="fixed inset-0 bg-black/80 backdrop-blur-sm z-50 lg:hidden"
+                            className="fixed inset-0 bg-black/80 backdrop-blur-sm z-50 cursor-pointer"
                         />
                         <motion.div
                             initial={{ y: '100%' }}
                             animate={{ y: 0 }}
                             exit={{ y: '100%' }}
                             transition={{ type: 'spring', bounce: 0, duration: 0.4 }}
-                            className="fixed bottom-0 left-0 right-0 z-50 lg:hidden bg-zinc-950 rounded-t-[2rem] border-t border-white/10 flex flex-col max-h-[85vh]"
+                            className="fixed bottom-0 left-0 right-0 md:left-auto md:right-6 md:bottom-24 md:w-[400px] z-50 bg-zinc-950 md:rounded-3xl rounded-t-[2rem] border md:border-white/10 border-t border-white/10 flex flex-col max-h-[85vh] shadow-[0_0_50px_rgba(0,0,0,0.8)]"
                         >
                             <div className="flex justify-between items-center p-6 pb-2">
                                 <h3 className="font-bold text-xl text-white">Корзина</h3>
