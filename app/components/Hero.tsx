@@ -46,8 +46,8 @@ export default function Hero() {
                     transition={{ delay: 0.5, duration: 0.9, ease: [0.22, 1, 0.36, 1] }}
                     className="text-6xl md:text-8xl lg:text-9xl font-black text-white tracking-tight mb-6"
                 >
-                    SAKURA
-                    <span className="block text-orange-600">SHAWARMA</span>
+                    STREET
+                    <span className="block text-orange-600">DÖNER</span>
                 </motion.h1>
 
                 <motion.p
