@@ -14,7 +14,7 @@ function InstagramIcon({ className }: { className?: string }) {
 }
 
 const WHATSAPP_NUMBER = '77081042366';
-const INSTAGRAM = 'doner.kebab.kz';
+const INSTAGRAM = 'street.doner.kz';
 
 export default function InfoSections() {
     return (

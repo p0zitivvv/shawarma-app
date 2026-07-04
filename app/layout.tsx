@@ -10,12 +10,12 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: 'Doner Kebab — Премиальная турецкая кухня с доставкой',
+  title: 'Street Döner — Премиальная турецкая кухня с доставкой',
   description:
     'Суши, роллы и сеты высочайшего качества с быстрой доставкой. Свежие ингредиенты, мастер-повара, турецкие традиции. Оформите заказ за одно нажатие через WhatsApp.',
   keywords: 'шаурму, роллы, сеты, доставка шаурму, турецкая кухня, sakura sushi',
   openGraph: {
-    title: 'Doner Kebab — турецкая кухня',
+    title: 'Street Döner — турецкая кухня',
     description: 'Премиальные шаурму и роллы с доставкой',
     type: 'website',
   },

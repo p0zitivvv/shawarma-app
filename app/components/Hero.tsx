@@ -10,7 +10,7 @@ export default function Hero() {
             <div className="absolute inset-0">
                 <Image
                     src="/hero.jpg"
-                    alt="Premium shawarma"
+                    alt="Premium Street Food"
                     fill
                     className="object-cover opacity-50"
                     priority

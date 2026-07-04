@@ -14,7 +14,7 @@ function InstagramIcon({ className }: { className?: string }) {
 }
 
 const WHATSAPP_NUMBER = '77081042366';
-const INSTAGRAM = 'doner.kebab.kz';
+const INSTAGRAM = 'street.doner.kz';
 
 export default function Footer() {
     return (
@@ -27,7 +27,7 @@ export default function Footer() {
                             <span className="text-white font-black text-lg">鮨</span>
                         </div>
                         <div>
-                            <p className="font-black text-xl tracking-widest uppercase text-white">DONER KEBAB</p>
+                            <p className="font-black text-xl tracking-widest uppercase text-white">STREET DÖNER</p>
                             <p className="text-white/30 text-xs">турецкая кухня в вашем городе</p>
                         </div>
                     </div>
@@ -53,7 +53,7 @@ export default function Footer() {
                     </div>
 
                     <div className="text-center md:text-right">
-                        <p className="text-white/20 text-xs">© {new Date().getFullYear()} Doner Kebab. Все права защищены.</p>
+                        <p className="text-white/20 text-xs">© {new Date().getFullYear()} Street Döner. Все права защищены.</p>
                         <p className="text-white/10 text-xs mt-1">Сделано с ❤️ для гурманов</p>
                     </div>
                 </div>
