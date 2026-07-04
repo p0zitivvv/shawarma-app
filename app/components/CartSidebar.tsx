@@ -18,7 +18,7 @@ export default function CartSidebar({ onCheckout, hideHeader }: CartSidebarProps
             {!hideHeader && (
                 <div className="flex items-center justify-between pb-4 border-b border-white/10">
                     <div className="flex items-center gap-3">
-                        <ShoppingBag size={20} className="text-red-500" />
+                        <ShoppingBag size={20} className="text-orange-500" />
                         <h2 className="text-white font-bold text-lg">Корзина</h2>
                     </div>
                     <span className="text-white/40 text-sm">{items.length} позиции</span>
@@ -73,7 +73,7 @@ export default function CartSidebar({ onCheckout, hideHeader }: CartSidebarProps
                                     <span className="text-white font-bold text-sm w-5 text-center">{item.quantity}</span>
                                     <button
                                         onClick={() => updateQuantity(item.id, 1)}
-                                        className="w-7 h-7 rounded-full bg-red-600/20 border border-red-600/30 flex items-center justify-center text-red-400 hover:bg-red-600 hover:text-white transition-all"
+                                        className="w-7 h-7 rounded-full bg-orange-600/20 border border-orange-600/30 flex items-center justify-center text-orange-400 hover:bg-orange-600 hover:text-white transition-all"
                                     >
                                         <Plus size={12} />
                                     </button>
@@ -88,7 +88,7 @@ export default function CartSidebar({ onCheckout, hideHeader }: CartSidebarProps
 
                                 <button
                                     onClick={() => removeItem(item.id)}
-                                    className="opacity-0 group-hover:opacity-100 text-white/30 hover:text-red-500 transition-all"
+                                    className="opacity-0 group-hover:opacity-100 text-white/30 hover:text-orange-500 transition-all"
                                 >
                                     <Trash2 size={14} />
                                 </button>
@@ -109,13 +109,13 @@ export default function CartSidebar({ onCheckout, hideHeader }: CartSidebarProps
                         <div className="flex items-center justify-between">
                             <span className="text-white/60 font-medium">Итого:</span>
                             <span className="text-white font-black text-xl">
-                                {total.toLocaleString('ru-KZ')} <span className="text-red-500 text-base">₸</span>
+                                {total.toLocaleString('ru-KZ')} <span className="text-orange-500 text-base">₸</span>
                             </span>
                         </div>
                         <motion.button
                             whileTap={{ scale: 0.97 }}
                             onClick={onCheckout}
-                            className="w-full py-4 bg-red-600 hover:bg-red-500 text-white font-bold tracking-widest uppercase text-sm rounded-xl transition-all duration-300 hover:shadow-[0_0_30px_rgba(220,38,38,0.4)]"
+                            className="w-full py-4 bg-orange-600 hover:bg-orange-500 text-white font-bold tracking-widest uppercase text-sm rounded-xl transition-all duration-300 hover:shadow-[0_0_30px_rgba(234,88,12,0.4)]"
                         >
                             Оформить заказ
                         </motion.button>

@@ -25,11 +25,11 @@ export default function MobileCart({ onCheckout }: MobileCartProps) {
                         exit={{ scale: 0, opacity: 0, y: 20 }}
                         whileTap={{ scale: 0.9 }}
                         onClick={() => setIsOpen(true)}
-                        className="fixed bottom-6 right-6 z-40 bg-red-600 text-white rounded-full p-4 shadow-[0_4px_30px_rgba(220,38,38,0.5)] flex items-center justify-center gap-2 hover:bg-red-500 transition-colors"
+                        className="fixed bottom-6 right-6 z-40 bg-orange-600 text-white rounded-full p-4 shadow-[0_4px_30px_rgba(234,88,12,0.5)] flex items-center justify-center gap-2 hover:bg-orange-500 transition-colors"
                     >
                         <div className="relative">
                             <ShoppingBag size={24} />
-                            <span className="absolute -top-2 -right-2 bg-white text-red-600 text-[10px] font-bold w-5 h-5 flex items-center justify-center rounded-full leading-none">
+                            <span className="absolute -top-2 -right-2 bg-white text-orange-600 text-[10px] font-bold w-5 h-5 flex items-center justify-center rounded-full leading-none">
                                 {totalItems}
                             </span>
                         </div>

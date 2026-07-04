@@ -10,7 +10,7 @@ export default function Hero() {
             <div className="absolute inset-0">
                 <Image
                     src="/hero.jpg"
-                    alt="Premium sushi"
+                    alt="Premium shawarma"
                     fill
                     className="object-cover opacity-50"
                     priority
@@ -21,7 +21,7 @@ export default function Hero() {
 
             {/* Decorative red line */}
             <motion.div
-                className="absolute top-0 left-1/2 -translate-x-1/2 w-px h-32 bg-gradient-to-b from-transparent to-red-600"
+                className="absolute top-0 left-1/2 -translate-x-1/2 w-px h-32 bg-gradient-to-b from-transparent to-orange-600"
                 initial={{ scaleY: 0, opacity: 0 }}
                 animate={{ scaleY: 1, opacity: 1 }}
                 transition={{ delay: 0.8, duration: 1 }}
@@ -35,8 +35,8 @@ export default function Hero() {
                     transition={{ delay: 0.3, duration: 0.8 }}
                     className="mb-6"
                 >
-                    <span className="text-red-500 text-sm tracking-[0.4em] uppercase font-semibold">
-                        Японская кухня
+                    <span className="text-orange-500 text-sm tracking-[0.4em] uppercase font-semibold">
+                        турецкая кухня
                     </span>
                 </motion.div>
 
@@ -47,7 +47,7 @@ export default function Hero() {
                     className="text-6xl md:text-8xl lg:text-9xl font-black text-white tracking-tight mb-6"
                 >
                     SAKURA
-                    <span className="block text-red-600">SUSHI</span>
+                    <span className="block text-orange-600">SHAWARMA</span>
                 </motion.h1>
 
                 <motion.p
@@ -67,10 +67,10 @@ export default function Hero() {
                 >
                     <a
                         href="#menu"
-                        className="group relative px-10 py-4 bg-red-600 text-white font-bold tracking-widest uppercase text-sm rounded-full overflow-hidden transition-all duration-300 hover:shadow-[0_0_40px_rgba(220,38,38,0.5)] hover:scale-105"
+                        className="group relative px-10 py-4 bg-orange-600 text-white font-bold tracking-widest uppercase text-sm rounded-full overflow-hidden transition-all duration-300 hover:shadow-[0_0_40px_rgba(234,88,12,0.5)] hover:scale-105"
                     >
                         <span className="relative z-10">Заказать</span>
-                        <div className="absolute inset-0 bg-red-500 translate-y-full group-hover:translate-y-0 transition-transform duration-300" />
+                        <div className="absolute inset-0 bg-orange-500 translate-y-full group-hover:translate-y-0 transition-transform duration-300" />
                     </a>
                     <a
                         href="#menu"

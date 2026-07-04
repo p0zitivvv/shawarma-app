@@ -30,19 +30,19 @@ body {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #dc2626;
+  background: #ea580c;
   border-radius: 2px;
 }
 
 /* Selection */
 ::selection {
-  background: rgba(220, 38, 38, 0.3);
+  background: rgba(234, 88, 12, 0.3);
   color: #fff;
 }
 
 /* Focus rings */
 *:focus-visible {
-  outline: 2px solid rgba(220, 38, 38, 0.5);
+  outline: 2px solid rgba(234, 88, 12, 0.5);
   outline-offset: 2px;
 }
 

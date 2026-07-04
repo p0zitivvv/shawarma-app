@@ -35,7 +35,7 @@ export default function Header() {
                 {/* Logo */}
                 <div className="flex justify-start">
                     <a href="#" className="flex items-center gap-3 group">
-                        <div className="w-9 h-9 bg-red-600 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                        <div className="w-9 h-9 bg-orange-600 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
                             <span className="text-white font-black text-base">鮨</span>
                         </div>
                         <span className="font-black text-xl tracking-widest uppercase text-white">SAKURA</span>

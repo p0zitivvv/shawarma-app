@@ -14,7 +14,7 @@ function InstagramIcon({ className }: { className?: string }) {
 }
 
 const WHATSAPP_NUMBER = '77081042366';
-const INSTAGRAM = 'sakura.sushi.kz';
+const INSTAGRAM = 'doner.kebab.kz';
 
 export default function InfoSections() {
     return (
@@ -29,9 +29,9 @@ export default function InfoSections() {
                         transition={{ duration: 0.6 }}
                         className="text-center mb-16"
                     >
-                        <span className="text-red-500 text-xs tracking-[0.4em] uppercase font-semibold">Логистика</span>
+                        <span className="text-orange-500 text-xs tracking-[0.4em] uppercase font-semibold">Логистика</span>
                         <h2 className="text-5xl md:text-6xl font-black text-white mt-3 mb-4">Доставка</h2>
-                        <div className="w-16 h-px bg-red-600 mx-auto" />
+                        <div className="w-16 h-px bg-orange-600 mx-auto" />
                     </motion.div>
 
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -60,8 +60,8 @@ export default function InfoSections() {
                                 transition={{ delay: i * 0.1, duration: 0.6 }}
                                 className="text-center p-8 bg-zinc-900/60 border border-white/5 rounded-2xl"
                             >
-                                <div className="w-16 h-16 rounded-full bg-red-600/10 border border-red-600/20 flex items-center justify-center mx-auto mb-5">
-                                    <item.icon size={26} className="text-red-500" />
+                                <div className="w-16 h-16 rounded-full bg-orange-600/10 border border-orange-600/20 flex items-center justify-center mx-auto mb-5">
+                                    <item.icon size={26} className="text-orange-500" />
                                 </div>
                                 <h3 className="text-white font-bold text-lg mb-3">{item.title}</h3>
                                 <p className="text-white/40 text-sm leading-relaxed">{item.desc}</p>
@@ -84,7 +84,7 @@ export default function InfoSections() {
                             className="space-y-8"
                         >
                             <div>
-                                <span className="text-red-500 text-xs tracking-[0.4em] uppercase font-semibold">График</span>
+                                <span className="text-orange-500 text-xs tracking-[0.4em] uppercase font-semibold">График</span>
                                 <h2 className="text-4xl font-black text-white mt-2 mb-6">Время работы</h2>
                                 <div className="space-y-3">
                                     {[
@@ -101,15 +101,15 @@ export default function InfoSections() {
                             </div>
 
                             <div>
-                                <span className="text-red-500 text-xs tracking-[0.4em] uppercase font-semibold">Свяжитесь с нами</span>
+                                <span className="text-orange-500 text-xs tracking-[0.4em] uppercase font-semibold">Свяжитесь с нами</span>
                                 <h2 className="text-4xl font-black text-white mt-2 mb-6">Контакты</h2>
                                 <div className="space-y-4">
                                     <a
                                         href="tel:+77001234567"
                                         className="flex items-center gap-4 group"
                                     >
-                                        <div className="w-12 h-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center group-hover:border-red-500/40 group-hover:bg-red-600/10 transition-all">
-                                            <Phone size={18} className="text-white/50 group-hover:text-red-400 transition-colors" />
+                                        <div className="w-12 h-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center group-hover:border-orange-500/40 group-hover:bg-orange-600/10 transition-all">
+                                            <Phone size={18} className="text-white/50 group-hover:text-orange-400 transition-colors" />
                                         </div>
                                         <div>
                                             <p className="text-white/30 text-xs">Телефон</p>

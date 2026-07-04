@@ -14,7 +14,7 @@ function InstagramIcon({ className }: { className?: string }) {
 }
 
 const WHATSAPP_NUMBER = '77081042366';
-const INSTAGRAM = 'sakura.sushi.kz';
+const INSTAGRAM = 'doner.kebab.kz';
 
 export default function Footer() {
     return (
@@ -23,12 +23,12 @@ export default function Footer() {
                 <div className="flex flex-col md:flex-row items-center justify-between gap-8">
                     {/* Logo */}
                     <div className="flex items-center gap-3">
-                        <div className="w-10 h-10 bg-red-600 rounded-full flex items-center justify-center">
+                        <div className="w-10 h-10 bg-orange-600 rounded-full flex items-center justify-center">
                             <span className="text-white font-black text-lg">鮨</span>
                         </div>
                         <div>
-                            <p className="font-black text-xl tracking-widest uppercase text-white">SAKURA SUSHI</p>
-                            <p className="text-white/30 text-xs">Японская кухня в вашем городе</p>
+                            <p className="font-black text-xl tracking-widest uppercase text-white">DONER KEBAB</p>
+                            <p className="text-white/30 text-xs">турецкая кухня в вашем городе</p>
                         </div>
                     </div>
 
@@ -53,7 +53,7 @@ export default function Footer() {
                     </div>
 
                     <div className="text-center md:text-right">
-                        <p className="text-white/20 text-xs">© {new Date().getFullYear()} Sakura Sushi. Все права защищены.</p>
+                        <p className="text-white/20 text-xs">© {new Date().getFullYear()} Doner Kebab. Все права защищены.</p>
                         <p className="text-white/10 text-xs mt-1">Сделано с ❤️ для гурманов</p>
                     </div>
                 </div>

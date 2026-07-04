@@ -130,7 +130,7 @@ export default function OrderModal({ isOpen, onClose }: OrderModalProps) {
                                 <div className="border-t border-white/10 mt-3 pt-3 flex justify-between">
                                     <span className="text-white/60 font-medium">Итого:</span>
                                     <span className="text-white font-black text-lg">
-                                        {total.toLocaleString('ru-KZ')} <span className="text-red-500">₸</span>
+                                        {total.toLocaleString('ru-KZ')} <span className="text-orange-500">₸</span>
                                     </span>
                                 </div>
                             </div>
@@ -153,7 +153,7 @@ export default function OrderModal({ isOpen, onClose }: OrderModalProps) {
                                             required={field.required}
                                             value={form[field.name as keyof typeof form]}
                                             onChange={handleChange}
-                                            className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white placeholder:text-white/20 focus:outline-none focus:border-red-500/50 focus:bg-white/8 transition-all text-sm"
+                                            className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white placeholder:text-white/20 focus:outline-none focus:border-orange-500/50 focus:bg-white/8 transition-all text-sm"
                                         />
                                     </div>
                                 ))}
@@ -168,7 +168,7 @@ export default function OrderModal({ isOpen, onClose }: OrderModalProps) {
                                         rows={3}
                                         value={form.comment}
                                         onChange={handleChange}
-                                        className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white placeholder:text-white/20 focus:outline-none focus:border-red-500/50 transition-all text-sm resize-none"
+                                        className="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 text-white placeholder:text-white/20 focus:outline-none focus:border-orange-500/50 transition-all text-sm resize-none"
                                     />
                                 </div>
 

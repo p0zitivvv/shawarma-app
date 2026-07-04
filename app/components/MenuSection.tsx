@@ -67,9 +67,9 @@ export default function MenuSection() {
             <div className="max-w-7xl mx-auto px-6 lg:px-10">
                 {/* Section header */}
                 <motion.div {...reveal} className="text-center mb-16">
-                    <span className="text-red-500 text-xs tracking-[0.4em] uppercase font-semibold">Наше</span>
+                    <span className="text-orange-500 text-xs tracking-[0.4em] uppercase font-semibold">Наше</span>
                     <h2 className="text-5xl md:text-6xl font-black text-white mt-3 mb-4">Меню</h2>
-                    <div className="w-16 h-px bg-red-600 mx-auto" />
+                    <div className="w-16 h-px bg-orange-600 mx-auto" />
                 </motion.div>
 
                 {/* Category tabs */}
@@ -86,7 +86,7 @@ export default function MenuSection() {
                             {activeCategory === cat.id && (
                                 <motion.div
                                     layoutId="category-pill"
-                                    className="absolute inset-0 bg-red-600 rounded-full"
+                                    className="absolute inset-0 bg-orange-600 rounded-full"
                                     transition={{ type: 'spring', stiffness: 300, damping: 30 }}
                                 />
                             )}
@@ -114,7 +114,7 @@ export default function MenuSection() {
                                     initial={{ opacity: 0, y: 30 }}
                                     animate={{ opacity: 1, y: 0 }}
                                     transition={{ delay: i * 0.07, duration: 0.5 }}
-                                    className="group relative bg-zinc-900/70 backdrop-blur-sm border border-white/5 rounded-2xl overflow-hidden hover:border-red-600/30 hover:shadow-[0_0_40px_rgba(220,38,38,0.1)] transition-all duration-500"
+                                    className="group relative bg-zinc-900/70 backdrop-blur-sm border border-white/5 rounded-2xl overflow-hidden hover:border-orange-600/30 hover:shadow-[0_0_40px_rgba(234,88,12,0.1)] transition-all duration-500"
                                 >
                                     {/* Image */}
                                     <div className="relative h-48 overflow-hidden">
@@ -141,7 +141,7 @@ export default function MenuSection() {
                                             <div>
                                                 <p className="text-white/30 text-xs mb-0.5">{item.weight}</p>
                                                 <p className="text-white font-bold text-xl">
-                                                    {item.price.toLocaleString('ru-KZ')} <span className="text-red-500 text-base">₸</span>
+                                                    {item.price.toLocaleString('ru-KZ')} <span className="text-orange-500 text-base">₸</span>
                                                 </p>
                                             </div>
                                             <motion.button
@@ -149,7 +149,7 @@ export default function MenuSection() {
                                                 whileTap={{ scale: 0.85 }}
                                                 className={`w-11 h-11 rounded-full flex items-center justify-center font-bold text-lg transition-all duration-300 shadow-lg ${added[item.id]
                                                     ? 'bg-green-600 scale-110'
-                                                    : 'bg-red-600 hover:bg-red-500 hover:shadow-red-500/50 hover:shadow-xl hover:scale-110'
+                                                    : 'bg-orange-600 hover:bg-orange-500 hover:shadow-orange-500/50 hover:shadow-xl hover:scale-110'
                                                     }`}
                                             >
                                                 <span className={`transition-all duration-200 ${added[item.id] ? 'rotate-45' : ''}`}>
