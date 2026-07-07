@@ -79,3 +79,14 @@ img {
 .delay-300 {
   animation-delay: 0.3s;
 }
+
+/* Custom animations added for redesign */
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+.animate-shimmer {
+  animation: shimmer 2s infinite;
+}

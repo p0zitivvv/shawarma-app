@@ -13,48 +13,70 @@ function InstagramIcon({ className }: { className?: string }) {
     );
 }
 
+function FlameIcon() {
+    return (
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+            <path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z" />
+        </svg>
+    );
+}
+
 const WHATSAPP_NUMBER = '77081042366';
 const INSTAGRAM = 'street.doner.kz';
 
 export default function Footer() {
     return (
-        <footer className="bg-black border-t border-white/5 py-16">
-            <div className="max-w-7xl mx-auto px-6 lg:px-10">
-                <div className="flex flex-col md:flex-row items-center justify-between gap-8">
-                    {/* Logo */}
-                    <div className="flex items-center gap-3">
-                        <div className="w-10 h-10 bg-orange-600 rounded-full flex items-center justify-center">
-                            <span className="text-white font-black text-lg">鮨</span>
-                        </div>
-                        <div>
-                            <p className="font-black text-xl tracking-widest uppercase text-white">STREET DÖNER</p>
-                            <p className="text-white/30 text-xs">турецкая кухня в вашем городе</p>
+        <footer className="relative bg-black border-t border-white/10 py-16 overflow-hidden">
+            {/* Subtle glow border at the top of the footer */}
+            <div className="absolute top-0 left-1/2 -translate-x-1/2 w-1/2 h-[1px] bg-gradient-to-r from-transparent via-orange-500/50 to-transparent" />
+
+            <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-10">
+                <div className="flex flex-col md:flex-row items-center justify-between gap-10">
+
+                    {/* Logo Section */}
+                    <div className="flex flex-col items-center md:items-start gap-2">
+                        <div className="flex items-center gap-3 group cursor-pointer">
+                            <div className="w-12 h-12 bg-gradient-to-br from-orange-500 to-red-600 rounded-2xl flex items-center justify-center shadow-[0_0_20px_rgba(249,115,22,0.4)] group-hover:scale-105 transition-transform">
+                                <FlameIcon className="text-white" />
+                            </div>
+                            <div>
+                                <p className="font-black text-2xl tracking-[0.1em] uppercase text-white leading-none mb-1">STREET DÖNER</p>
+                                <p className="text-orange-500/80 text-[10px] font-bold tracking-[0.3em] uppercase">ТУРЕЦКИЙ СТРИТ-ФУД</p>
+                            </div>
                         </div>
                     </div>
 
-                    {/* Social links */}
+                    {/* Social Links */}
                     <div className="flex items-center gap-4">
                         <a
                             href={`https://wa.me/${WHATSAPP_NUMBER}`}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="w-12 h-12 rounded-full bg-[#25D366]/10 border border-[#25D366]/20 flex items-center justify-center hover:bg-[#25D366]/20 hover:border-[#25D366]/50 transition-all group"
+                            className="group relative flex items-center justify-center w-14 h-14 rounded-2xl bg-white/5 border border-white/10 hover:border-[#25D366]/50 transition-all duration-300"
+                            aria-label="Написать в WhatsApp"
                         >
-                            <MessageCircle size={20} className="text-[#25D366]/60 group-hover:text-[#25D366]" />
+                            <div className="absolute inset-0 bg-[#25D366]/20 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity blur-md" />
+                            <MessageCircle size={22} className="text-white/50 group-hover:text-[#25D366] transition-colors relative z-10" />
                         </a>
+
                         <a
                             href={`https://instagram.com/${INSTAGRAM}`}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="w-12 h-12 rounded-full bg-pink-600/10 border border-pink-600/20 flex items-center justify-center hover:bg-pink-600/20 hover:border-pink-600/50 transition-all group"
+                            className="group relative flex items-center justify-center w-14 h-14 rounded-2xl bg-white/5 border border-white/10 hover:border-pink-500/50 transition-all duration-300"
+                            aria-label="Перейти в Instagram"
                         >
-                            <InstagramIcon className="text-pink-500/60 group-hover:text-pink-500" />
+                            <div className="absolute inset-0 bg-pink-500/20 rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity blur-md" />
+                            <InstagramIcon className="text-white/50 group-hover:text-pink-500 transition-colors relative z-10" />
                         </a>
                     </div>
 
-                    <div className="text-center md:text-right">
-                        <p className="text-white/20 text-xs">© {new Date().getFullYear()} Street Döner. Все права защищены.</p>
-                        <p className="text-white/10 text-xs mt-1">Сделано с ❤️ для гурманов</p>
+                    {/* Copyright & Sign */}
+                    <div className="text-center md:text-right flex flex-col items-center md:items-end">
+                        <p className="text-white/40 text-xs font-medium tracking-wide">© {new Date().getFullYear()} Street Döner. Все права защищены.</p>
+                        <p className="text-white/20 text-[10px] font-bold tracking-[0.2em] uppercase mt-2 border border-white/10 rounded-full px-3 py-1 bg-white/5">
+                            Создано с 🔥 для гурманов
+                        </p>
                     </div>
                 </div>
             </div>
